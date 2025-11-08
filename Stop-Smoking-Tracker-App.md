@@ -9,8 +9,8 @@ A:
 
 
 
-B: Die App verwendet Firebase Firestore als persistente Storage.
-Darin werden alle Benutzerdaten dauerhaft gespeichert – z. B. das Startdatum des Rauchstopps, Anzahl gerauchter Zigaretten, etc. 
+B: Die App verwendet Firebase Firestore als Storage.
+Darin werden alle Benutzerdaten dauerhaft gespeichert z.B. das Startdatum des Rauchstopps, Anzahl gerauchter Zigaretten, etc. 
 Zur Authentifizierung wird Firebase Authentication eingesetzt.
 Jeder Benutzer kann sich mit E-Mail und Passwort registrieren und anschliessend anmelden.
 Dies sorgt für Datenschutz und eine klare Trennung der Benutzerprofile.
