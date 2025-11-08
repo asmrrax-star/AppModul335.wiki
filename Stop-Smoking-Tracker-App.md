@@ -1,4 +1,4 @@
-Ich habe mich dafür entschieden eine App zu erstellen für Menschen die mit dem Rauchen aufgehört haben. Dadurch kann man sein rauchfreies Leben tracken und auch sehen wie viel Geld man gespart hat. Man kann auch seine Rückfälle dokumentieren und durch eine Statistik hat man alles im Blick. 
+Ich habe mich entschieden, eine App zu entwickeln, die Menschen unterstützt, die mit dem Rauchen aufgehört haben. Mit der App kann man sein rauchfreies Leben verfolgen und sehen, wie viel Geld man bereits gespart hat. Zudem lassen sich Rückfälle dokumentieren, und durch übersichtliche Statistiken behält man jederzeit den Überblick über den eigenen Fortschritt.
 
 Aufgabe 1: 
 
