@@ -7,6 +7,4 @@ B:
 
 Für die Datenspeicherung wird Firebase Firestore genutzt,
 wo alle Benutzerinformationen (Startdatum, Rückfälle, Preis pro Packung) gespeichert werden.
-Die Firebase Authentication dient zum Registrieren und Anmelden von Benutzern,
-damit jede Person nur ihre eigenen Daten sehen und bearbeiten kann.
-Da keine Sensoren verwendet werden, liegt der Fokus auf Datenspeicherung, Sicherheit und Benutzerfreundlichkeit.
+Die Firebase Authentication dient zum Registrieren und Anmelden von Benutzern, damit jede Person nur ihre eigenen Daten sehen und bearbeiten kann.
